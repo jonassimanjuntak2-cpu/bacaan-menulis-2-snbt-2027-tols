@@ -1,0 +1,6 @@
+{
+  "name": "Pemahaman Bacaan dan Menulis Gacor Mister Jonas 2",
+  "description": "Aplikasi web interaktif latihan dan try out SNBT 2027 subtes Pemahaman Bacaan dan Menulis dengan pembahasan lengkap, narator suara dwibahasa, dan simulasi skor IRT 200-800 oleh Mister Jonas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
